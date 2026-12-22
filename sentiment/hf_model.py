@@ -6,7 +6,6 @@
 # pipeline  : Hugging Face의 사전학습 모델을 쉽게 사용하는 API
 
 from functools import lru_cache
-from transformers import pipeline
 
 
 # ============================================================
@@ -39,6 +38,7 @@ def get_classifier():
 
     # text-classification : 텍스트 분류 작업
     # model=MODEL_ID     : ②에서 지정한 모델 사용
+    from transformers import pipeline
 
     return pipeline(
         "text-classification",

@@ -2,6 +2,7 @@
 
 Hugging Face 사전학습 다국어 감정분석 모델(`tabularisai/multilingual-sentiment-analysis`)을 **FastAPI + Jinja2**로 서빙하는 웹 애플리케이션입니다.
 
+[![CI](https://github.com/sonsw4010-cmyk/fastapi_sentiment/actions/workflows/ci.yml/badge.svg)](https://github.com/sonsw4010-cmyk/fastapi_sentiment/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/Python-3.11+-3776AB?logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
 ![HuggingFace](https://img.shields.io/badge/HuggingFace-Transformers-FFD21E?logo=huggingface&logoColor=black)
