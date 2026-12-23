@@ -68,7 +68,7 @@ uvicorn main:app --reload --port 8000
 
 - 감정분석 웹 화면: `http://127.0.0.1:8000/predict/`
 - Swagger API 문서: `http://127.0.0.1:8000/docs`
-- 테스트 실행: `pytest`
+- 테스트 실행: `pytest` (또는 `pytest tests/`)
 
 ---
 
